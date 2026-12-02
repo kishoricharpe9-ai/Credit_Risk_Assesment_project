@@ -14,7 +14,7 @@ An end-to-end full-stack Machine Learning application featuring a custom **HTML5
  Project Structure
 ##  Repository Structure
 
-```text
+
 Credit_Risk_Assessment_using_SHAP_and_Caliberation/
 │
 ├── static/                         # Frontend assets
@@ -53,7 +53,7 @@ Evaluated using 5-Fold Stratified Cross-Validation on financial loan records:
 
 ##  System Flow Diagram
 
-```text
+
 [ Applicant UI Input ]
          │
          ▼  (Asynchronous JSON POST via fetch())
